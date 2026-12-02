@@ -13,7 +13,7 @@
         <div id="input">
             <div>
                 <label>Name</label>
-                <input>
+                <input onkeyup="handleInput(event)">
             </div>
             <div>
                 <label>Roll Number</label>
@@ -31,6 +31,7 @@
         <div id="output">
             <img height="100"
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1a87AXvPKKu16P1lg-M-m7WVFNJwxmHQ22QEZw5_r6CqLI551y9Cr2P-U&s=10">
+            <h3 id="user-name"></h3>
         </div>
     </div>
     <script src="./events.js"></script>
