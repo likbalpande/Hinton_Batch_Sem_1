@@ -1,0 +1,8 @@
+.card-container {
+    padding: 16px;
+    margin: 24px auto;
+    width: 200px;
+    background-color: antiquewhite;
+    border-radius: 14px;
+    border: 1px solid brown;
+}
